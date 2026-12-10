@@ -42,8 +42,8 @@ If you just cloned this repository and need to create `video_env` from scratch:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/arpan238/video-studio.git
+cd video-studio
 
 # 2. Create the virtual environment (Python 3.13 recommended)
 python -m venv video_env
