@@ -20,40 +20,37 @@ A local **Flask + HTML5 Canvas + Three.js + MoviePy** studio for creating **9:16
 
 ---
 
-## 🚀 Quick Start (Windows)
+## 🛠️ Setup (Windows)
 
-If your virtual environment (`video_env`) is already set up in the project folder:
+Follow these steps the first time you set up the project:
 
 | Step | Action |
 | :---: | :--- |
 | **1** | Open the project folder in **File Explorer**. |
 | **2** | Click on the **address bar** at the top of File Explorer. |
 | **3** | Type **`cmd`** and press **Enter** to open Command Prompt in that folder. |
+| **4** | *(Skip if `video_env` already exists)* Create the virtual environment: **`python -m venv video_env`** and press **Enter**. |
+| **5** | Run **`video_env\Scripts\pip install flask && mkdir templates`** and press **Enter**. |
+
+> **Full Media & TTS Dependencies:** To enable Edge-TTS narration, FFmpeg MP4 export, and Python MoviePy rendering, also run in the same `cmd` window:
+> ```cmd
+> video_env\Scripts\pip install edge-tts moviepy imageio-ffmpeg pillow numpy
+> ```
+> Make sure `index.html` is placed inside the `templates` folder.
+
+---
+
+## 🚀 Start the App (Windows)
+
+| Step | Action |
+| :---: | :--- |
+| **1** | Open the project folder in **File Explorer**. |
+| **2** | Click on the **address bar** at the top of File Explorer. |
+| **3** | Type **`cmd`** and press **Enter**. |
 | **4** | Run **`video_env\Scripts\python app.py`** and press **Enter**. |
 | **5** | Open your browser and go to **`http://127.0.0.1:15159`**. |
 
 > **Custom Port:** The server defaults to port `15159`. You can override it using the `SERVER_PORT` or `PORT` environment variable.
-
----
-
-## 🛠️ First-Time Installation (Fresh Clone)
-
-If you just cloned this repository and need to create `video_env` from scratch:
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/arpan238/video-studio.git
-cd video-studio
-
-# 2. Create the virtual environment (Python 3.13 recommended)
-python -m venv video_env
-
-# 3. Install dependencies
-video_env\Scripts\pip install flask edge-tts moviepy imageio-ffmpeg pillow numpy
-
-# 4. Launch the studio
-video_env\Scripts\python app.py
-```
 
 ---
 
